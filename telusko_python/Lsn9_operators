@@ -1,0 +1,24 @@
+a,b = 3,2
+
+print(a+b,a-b,a*b,a/b,a//b,a%b,a < b,a > b,a <= b , a == b,a != b)
+#5 1 6 1.5 1 1
+
+#shorthand
+a += 2
+print(a)
+
+#shorthand
+a += 2
+print(a)
+
+a,b =7,4
+print(a<10,b>1)
+
+#combine two
+a,b =7,4
+print(a<10 and b>1)
+print(a<10 or b>1)
+
+result = False
+print(not result)
+#True
