@@ -7,15 +7,13 @@ def psecrets():
     return {"host": "localhost",
             "port": 5432,
             "database": "dbtest",
-            "user": "asingi",
-            "pass": "asingi123"}
+            "user": "asingi"}
 
 def Oraclesecrets():
       return {"host": "ArunaS",
             "port": 1521,
             "service_name": "freepdb1",
-            "user": "system"#,
-            #"pass": "sys123"
+            "user": "system"
             }
 
 password = getpass.getpass("Enter Oracle password: ")
